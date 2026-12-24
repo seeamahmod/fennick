@@ -51,7 +51,7 @@ function PhotoAccordion() {
             onFocus={() => setActive(i)}
             className="relative overflow-hidden rounded-3xl text-left"
           >
-            <Photo name={p.photo} alt={p.alt} priority={i === 0} sizes="(min-width: 768px) 672px, 100vw" className={open ? "object-[50%_10%]" : "object-[50%_10%] max-md:object-[50%_15%]"} />
+            <Photo name={p.photo} alt={p.alt} priority={i === 0} sizes="(min-width: 768px) 672px, 100vw" className={p.photo === "isla" ? "object-[50%_19%]" : open ? "object-[50%_10%]" : "object-[50%_10%] max-md:object-[50%_15%]"} />
             <span className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-b from-ink/0 to-ink/56" />
             <span
               className={`absolute right-4 bottom-12 flex items-center gap-3.5 rounded-[18px] bg-white p-4 whitespace-nowrap shadow-float transition-[opacity,transform] lg:top-6 lg:right-6 lg:bottom-auto ${open ? "delay-300 duration-700 ease-settle" : "pointer-events-none -translate-y-4 opacity-0 duration-200"}`}

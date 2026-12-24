@@ -52,8 +52,8 @@ export function Footer() {
         <div className="t-small flex flex-col justify-between gap-6 text-muted lg:flex-row lg:gap-12">
           <div className="max-w-[720px]">
             <p>
-              © 2026 Fennick Ltd. Registered in England and Wales, company no. 14820776. Authorised by the Financial Conduct Authority under the Electronic Money
-              Regulations 2011 (FRN 941820). Banking services provided by Calder Bank plc.
+              © 2026 Fennick Ltd. Registered in England and Wales, company no. 00000000. Authorised by the Financial Conduct Authority under the Electronic Money
+              Regulations 2011 (FRN 000000). Banking services provided by Calder Bank plc.
             </p>
             <p className="mt-3 font-medium text-ink">{conceptLine}</p>
           </div>

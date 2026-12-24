@@ -112,7 +112,7 @@ export const securityCards: { Icon: IconType; title: string; body: string }[] = 
 export const homeFaqs = [
   {
     q: "Is Fennick a real business bank account for sole traders?",
-    a: "Yes. You get a UK sort code and account number in your business name, a debit card and Apple Pay. Fennick Ltd is authorised by the FCA as an e-money institution, and your balance is held with Calder Bank plc and protected by the FSCS up to £85,000.",
+    a: "It is designed as one, with a UK sort code and account number in your business name, a debit card and Apple Pay. This site is a concept, though: Fennick is not a real bank, is not authorised by the FCA, and there is no account to open here.",
   },
   {
     q: "How long does it take to open a business account online?",
