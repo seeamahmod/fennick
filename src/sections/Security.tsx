@@ -7,7 +7,7 @@ export function Security() {
       <div className="wrap flex flex-col gap-10 lg:gap-16">
         <SplitHeader no="05" eyebrow="Security" title="Your business money, protected at every step" tone="light">
           <p className="t-lead max-w-[620px] text-stone lg:w-[380px] lg:shrink-0">
-            Fennick Ltd is authorised by the Financial Conduct Authority. Your balance is held with our UK partner bank and protected by the FSCS up to £85,000.
+            Fennick Ltd is authorised by the Financial Conduct Authority. Your balance is held with our UK partner bank and protected by the FSCS up to £120,000.
           </p>
         </SplitHeader>
         <ul data-stagger className="grid gap-4 sm:grid-cols-2 md:gap-6 xl:grid-cols-4">

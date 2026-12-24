@@ -50,8 +50,7 @@ export const SecurityPage = () => (
       <div>
         <h2 className="t-h3">How deposit protection works in the UK</h2>
         <p className="t-lead mt-5 text-muted">
-          If a UK bank fails, the Financial Services Compensation Scheme pays back eligible deposits. The limit is £120,000 for each person at each authorised firm. It was £85,000 until 1 December 2025, which
-          is the figure used in Fennick's sample copy.
+          If a UK bank fails, the Financial Services Compensation Scheme pays back eligible deposits. The limit is £120,000 for each person at each authorised firm. It rose from £85,000 on 1 December 2025.
         </p>
         <p className="t-lead mt-4 text-muted">
           A sole trader's personal and business money at the same bank count together. Money you keep with this website is not protected, because there is nowhere here to keep any.

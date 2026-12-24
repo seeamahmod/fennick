@@ -9,7 +9,7 @@ export function Guides() {
       <div className="wrap flex flex-col gap-10 lg:gap-14">
         <SplitHeader no="06" eyebrow="Guides" title="Freelance money guides for UK sole traders">
           <TextLink to="/guides" className="shrink-0">
-            Browse all 64 guides
+            Browse all {guides.length} guides
           </TextLink>
         </SplitHeader>
         <div className="grid gap-4 md:gap-6 lg:grid-cols-2">

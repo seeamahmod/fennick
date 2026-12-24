@@ -44,7 +44,7 @@ export const heroPanels: { photo: PhotoName; label: string; alt: string; note: {
 ];
 
 export const trustFacts: { Icon: IconType; title: string; body: string }[] = [
-  { Icon: ShieldCheckIcon, title: "FSCS protected", body: "Up to £85,000 with our partner bank" },
+  { Icon: ShieldCheckIcon, title: "FSCS protected", body: "Up to £120,000 with our partner bank" },
   { Icon: InstitutionIcon, title: "Regulated by the FCA", body: "Authorised e-money institution" },
   { Icon: StarIcon, title: "4.8 App Store rating", body: "From 38,000 freelancer reviews" },
   { Icon: UsersIcon, title: "120,000+ freelancers", body: "Across England, Scotland & Wales" },
@@ -103,7 +103,7 @@ export const features: {
 ];
 
 export const securityCards: { Icon: IconType; title: string; body: string }[] = [
-  { Icon: ShieldCheckIcon, title: "FSCS protected", body: "Balances up to £85,000 are protected through our partner bank, Calder Bank plc." },
+  { Icon: ShieldCheckIcon, title: "FSCS protected", body: "Balances up to £120,000 are protected through our partner bank, Calder Bank plc." },
   { Icon: LockIcon, title: "Freeze in one tap", body: "Lost your card at a market stall? Freeze it in the app and unfreeze it when it turns up." },
   { Icon: BellIcon, title: "Instant alerts", body: "Every payment in and out pings your phone within seconds, so nothing slips past you." },
   { Icon: FaceIdIcon, title: "Biometric log in", body: "Face ID, fingerprint and 3D Secure checks on every online card payment you make." },

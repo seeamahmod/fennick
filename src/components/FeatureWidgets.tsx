@@ -62,9 +62,9 @@ export function TaxPotWidget() {
         </p>
         <Rolling value={settled ? "£6,312.40" : "£5,736.40"} className="t-amount" />
         <div className="h-2 overflow-hidden rounded bg-line">
-          <div className={`h-full w-[63.3%] origin-left rounded bg-orange transition-transform delay-200 duration-1000 ease-out-soft ${settled ? "" : "scale-x-85"}`} />
+          <div className={`h-full w-[68.5%] origin-left rounded bg-orange transition-transform delay-200 duration-1000 ease-out-soft ${settled ? "" : "scale-x-85"}`} />
         </div>
-        <p className="t-small text-muted">64% of your estimated £9,212 bill</p>
+        <p className="t-small text-muted">69% of your estimated £9,212 bill</p>
       </Card>
     </div>
   );
