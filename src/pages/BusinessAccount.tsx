@@ -76,7 +76,7 @@ export const BusinessAccount = () => (
 
     <Section className="grid gap-10 lg:grid-cols-2 lg:gap-24">
       <div data-parallax-img="0.94" className="relative min-h-[360px] overflow-hidden rounded-3xl lg:min-h-full">
-        <Photo name="graham" alt="Graham, a consultant, on the phone beside a canal" sizes="(min-width: 1024px) 1000px, 760px" />
+        <Photo name="graham" alt="Graham, a consultant, on the phone beside a canal" sizes="(min-width: 1024px) 1000px, 760px" className="object-top" />
       </div>
       <div>
         <Words text="Switching, without a gap in your income" className="t-h2" />

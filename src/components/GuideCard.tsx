@@ -37,7 +37,7 @@ export function GuideRow({ guide }: { guide: Guide }) {
   return (
     <article className="flex h-full flex-col gap-2 rounded-3xl bg-white p-3 sm:flex-row sm:gap-6 md:p-4">
       <div data-parallax-img="0.96" className="relative h-[220px] shrink-0 overflow-hidden rounded-2xl sm:h-[278px] sm:w-[220px]">
-        <Photo name={guide.photo} alt={guide.alt} sizes="(min-width: 640px) 420px, 100vw" className="object-[50%_20%]" />
+        <Photo name={guide.photo} alt={guide.alt} sizes="(min-width: 640px) 420px, 100vw" className="object-[50%_8%]" />
       </div>
       <div className="flex grow flex-col items-start justify-between gap-6 p-3 sm:py-4 sm:pr-4 sm:pl-0">
         <div className="flex max-w-[296px] flex-col gap-4">

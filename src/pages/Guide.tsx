@@ -7,6 +7,7 @@ import { Photo } from "../components/Photo";
 import { Button, TextLink } from "../components/ui";
 import { Words } from "../components/Words";
 import { factsChecked, guideBySlug, guides, type GuideSection } from "../data/guides";
+import { photos } from "../data/photos";
 import { NotFound } from "./NotFound";
 
 const anchor = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -14,6 +15,7 @@ const anchor = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g,
 export function GuidePage() {
   const guide = guideBySlug(useParams().slug);
   if (!guide) return <NotFound />;
+  const portrait = photos[guide.photo].height > photos[guide.photo].width;
   const related = [...guides.filter((g) => g.slug !== guide.slug && g.category === guide.category), ...guides.filter((g) => g.category !== guide.category)].slice(0, 2);
   const contents = [...guide.sections.map((s) => s.heading), ...(guide.checklist ? ["Your checklist"] : [])];
 
@@ -25,17 +27,20 @@ export function GuidePage() {
           <Words as="h1" text={guide.title} className="t-h1" />
           <p className="t-lead max-w-[680px] text-muted">{guide.intro}</p>
         </div>
-        <div className="relative mt-10 h-[280px] overflow-hidden rounded-3xl md:h-[440px] lg:mt-14 lg:h-[520px]">
-          <Photo name={guide.photo} alt={guide.alt} sizes="(min-width: 1366px) 1320px, 100vw" className="object-[50%_30%]" priority />
+        {/* Portraits sit beside the facts on desktop: a wide banner would cut the head off. */}
+        <div className={`mt-10 grid gap-4 md:gap-6 lg:mt-14 ${portrait ? "lg:grid-cols-2" : ""}`}>
+          <div className="relative h-[280px] overflow-hidden rounded-3xl md:h-[440px] lg:h-[520px]">
+            <Photo name={guide.photo} alt={guide.alt} sizes={portrait ? "(min-width: 1024px) 648px, 100vw" : "(min-width: 1366px) 1320px, 100vw"} className="object-top" priority />
+          </div>
+          <dl className={`grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-line ${portrait ? "" : "lg:grid-cols-4"}`}>
+            {guide.keyFacts.map((f) => (
+              <div key={f.label} className="flex flex-col justify-end bg-white p-5 md:p-8">
+                <dt className="t-small text-muted">{f.label}</dt>
+                <dd className="mt-1 font-semibold md:text-xl/7">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-        <dl className="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-line md:mt-6 lg:grid-cols-4">
-          {guide.keyFacts.map((f) => (
-            <div key={f.label} className="bg-white p-5 md:p-8">
-              <dt className="t-small text-muted">{f.label}</dt>
-              <dd className="mt-1 font-semibold md:text-xl/7">{f.value}</dd>
-            </div>
-          ))}
-        </dl>
 
         <div className="mt-14 grid gap-10 lg:mt-24 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-20">
           <nav aria-label="In this guide" className="lg:sticky lg:top-28 lg:self-start">

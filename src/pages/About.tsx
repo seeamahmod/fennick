@@ -20,7 +20,7 @@ export const About = () => (
           <Photo name="ellie" alt="Ellie packing candles for a customer in her studio" sizes="(min-width: 768px) 880px, 520px" priority />
         </div>
         <div data-parallax-img="0.94" className="relative h-[320px] overflow-hidden rounded-3xl md:h-[520px]">
-          <Photo name="callum" alt="Callum planing a board in his furniture workshop" sizes="(min-width: 768px) 440px, 100vw" className="object-[50%_25%]" />
+          <Photo name="callum" alt="Callum planing a board in his furniture workshop" sizes="(min-width: 768px) 440px, 100vw" className="object-[50%_12%]" />
         </div>
       </div>
     </PageTop>

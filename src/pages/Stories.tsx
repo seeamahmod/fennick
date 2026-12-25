@@ -19,7 +19,7 @@ export const StoriesPage = () => (
           <li key={s.slug}>
             <article className="group relative grid overflow-hidden rounded-3xl bg-white md:grid-cols-2">
               <div data-parallax-img="0.94" className={`relative h-[360px] overflow-hidden md:h-[520px] ${i % 2 ? "md:order-2" : ""}`}>
-                <Photo name={s.photo} alt={s.alt} sizes="(min-width: 768px) 680px, 100vw" className="object-[50%_18%]" priority={i === 0} />
+                <Photo name={s.photo} alt={s.alt} sizes="(min-width: 768px) 680px, 100vw" className="object-[50%_8%]" priority={i === 0} />
               </div>
               <div className="flex flex-col justify-between gap-10 p-6 md:p-10 lg:p-14">
                 <p className="t-small font-medium text-muted">{s.role}</p>

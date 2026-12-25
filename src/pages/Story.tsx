@@ -24,7 +24,7 @@ export function StoryPage() {
       <PageTop className="grid gap-10 lg:grid-cols-[520px_1fr] lg:gap-20">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <div className="relative h-[460px] overflow-hidden rounded-3xl md:h-[600px] lg:h-[min(640px,calc(100vh-150px))]">
-            <Photo name={story.photo} alt={story.alt} sizes="(min-width: 1024px) 520px, 100vw" className="object-[50%_18%]" priority />
+            <Photo name={story.photo} alt={story.alt} sizes="(min-width: 1024px) 520px, 100vw" className="object-[50%_8%]" priority />
           </div>
         </div>
         <article>
