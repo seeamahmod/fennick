@@ -10,7 +10,9 @@ import { NotFound } from "./NotFound";
 export function StoryPage() {
   const story = storyBySlug(useParams().slug);
   if (!story) return <NotFound />;
-  const more = stories.filter((s) => s.slug !== story.slug).slice(0, 3);
+  // The next three in the list, starting again from the top, so every story is linked from others.
+  const at = stories.indexOf(story);
+  const more = [1, 2, 3].map((n) => stories[(at + n) % stories.length]);
   const facts = [
     ["Trade", story.trade],
     ["Based in", story.city],

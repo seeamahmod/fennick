@@ -1,5 +1,7 @@
 export type { IconProps } from "./Icon";
 export { AppleIcon } from "./Apple";
+export { ArrowLeftIcon } from "./ArrowLeft";
+export { ArrowRightIcon } from "./ArrowRight";
 export { ArrowUpRightIcon } from "./ArrowUpRight";
 export { BellIcon } from "./Bell";
 export { CarIcon } from "./Car";

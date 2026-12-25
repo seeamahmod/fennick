@@ -13,6 +13,8 @@ const included = [
   { title: "Standing orders and Direct Debits", body: "Pay the studio rent and yourself on the same day each month." },
   { title: "Cash at the Post Office", body: "For market days. Pay it in at the counter and it is in your balance the same day." },
   { title: "Export for your accountant", body: "Every transaction as a spreadsheet, or read-only access with one invite." },
+  { title: "A tax pot that fills itself", body: "Choose a share and it leaves every payment as it lands. Your January bill has its own place to wait." },
+  { title: "Invoices with a payment link", body: "Write one on your phone and send it as a link. Free covers five a month, and the paid plans have no limit." },
 ];
 
 const switching = [

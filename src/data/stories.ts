@@ -189,8 +189,174 @@ export const stories: Story[] = [
     ],
     feature: { label: "See the business account", to: "/business-account" },
   },
+  {
+    slug: "tom-griffiths",
+    name: "Tom Griffiths",
+    trade: "Baker",
+    city: "Cardiff",
+    role: "Baker, Cardiff",
+    photo: "tom",
+    alt: "Tom Griffiths shaping dough on a floured steel bench under the skylights of his bakery",
+    metric: "36 invoices on repeat",
+    quote: "I bake through the night. The last thing I want on a Sunday is to type out nine invoices.",
+    title: "How Tom got his Sundays back",
+    intro: "Tom bakes bread for nine Cardiff cafés and has the loaves on their counters by seven. The paperwork used to wait until his only day off.",
+    plan: "Pro",
+    potRate: "20%",
+    tradingSince: "2018",
+    body: [
+      {
+        heading: "Nine cafés, nine habits",
+        text: [
+          "One café wanted a bill every week, one wanted it by post and one paid only when reminded in person, over the flapjacks. Tom wrote each invoice by hand on Sunday from a floury order book.",
+          "He was not bad at it. He was asleep at the table for some of it.",
+        ],
+      },
+      {
+        heading: "An order that repeats itself",
+        text: [
+          "Most of his cafés take the same bread from week to week, so each one now has a repeat invoice. It goes out on Friday at noon. If somebody adds a tray of rolls, Tom changes that line on Thursday and leaves the rest alone.",
+          "Nine cafés, four weeks, 36 invoices, and he types none of them from scratch. Reminders cover the slow payers, so the flapjacks are back to being flapjacks.",
+        ],
+      },
+      {
+        heading: "What he would tell another baker",
+        text: ["Agree the order in writing, even if it is one line in a message. A repeat invoice is only as good as the order behind it."],
+      },
+    ],
+    week: [
+      { when: "Thursday", what: "Checks for changed orders before the first dough goes in the mixer." },
+      { when: "Friday", what: "Nine invoices leave at noon. By then he is in bed." },
+      { when: "Sunday", what: "Nothing. That was the whole point." },
+    ],
+    feature: { label: "See how invoicing works", to: "/invoicing" },
+  },
+  {
+    slug: "ros-whitaker",
+    name: "Ros Whitaker",
+    trade: "Yoga teacher",
+    city: "Brighton",
+    role: "Yoga teacher, Brighton",
+    photo: "ros",
+    alt: "Ros Whitaker sitting on a yellow chair in a wooden-floored studio, a rolled mat behind her",
+    metric: "£120 left after the tax bill",
+    quote: "It was only two classes a week. I had no idea my pension changed the tax on every one of them.",
+    title: "How Ros learned what two classes really earn",
+    intro: "Ros retired from teaching geography and started teaching yoga. Same early mornings, better floors, and a tax return she had never needed before.",
+    plan: "Free",
+    potRate: "20%",
+    tradingSince: "2023",
+    body: [
+      {
+        heading: "The allowance was already spent",
+        text: [
+          "Ros had read that the first £12,570 of income is free of Income Tax, and her classes bring in far less than that. What she missed is that the allowance covers everything together, and her teacher's pension had already used it up.",
+          "So what she makes from yoga is taxed at 20% from the first pound. The calculator could not tell her that, because it only looks at the business. A friend who does accounts could.",
+        ],
+      },
+      {
+        heading: "One fifth, every time",
+        text: [
+          "She set the pot to 20% and stopped thinking about it. Last year her classes took £5,400, so £1,080 went into the pot.",
+          "After £600 of hall hire her profit was £4,800 and the tax on it was £960. That left £120, which became a new set of blocks and a decent lunch.",
+        ],
+      },
+      {
+        heading: "What she tells other late starters",
+        text: ["If you have a pension or a job as well, ask somebody how the two add up before you pick a rate. It is a short question, and January is a bad time to ask it."],
+      },
+    ],
+    week: [
+      { when: "Tuesday", what: "Morning class by the sea. Places are paid through a link, so nobody hunts for change in a mat bag." },
+      { when: "Thursday", what: "Evening class, then she sends one invoice to the community centre that books her." },
+      { when: "Month end", what: "Pays for the hall and looks at the pot. It takes less time than the kettle." },
+    ],
+    feature: { label: "See how the tax pot works", to: "/tax-pot" },
+  },
+  {
+    slug: "leon-baptiste",
+    name: "Leon Baptiste",
+    trade: "Plant grower",
+    city: "Norwich",
+    role: "Plant grower, Norwich",
+    photo: "leon",
+    alt: "Leon Baptiste in a felt hat and an orange apron, smiling between potted herbs in his greenhouse",
+    metric: "£1,045 of mileage claimed",
+    quote: "I knew the van cost me money. I did not know every trip to market was worth writing down.",
+    title: "How Leon's van started to pull its weight",
+    intro: "Leon raises herbs and salad plants under glass outside Norwich and sells them at three markets. Half of the job is growing. The other half is driving.",
+    plan: "Pro",
+    potRate: "18%",
+    tradingSince: "2022",
+    body: [
+      {
+        heading: "A glovebox of fuel receipts",
+        text: [
+          "With his old van Leon kept every fuel receipt and claimed a share of them, which meant working out how much of each tank was plants and how much was his sister's sofa. He guessed low, to be safe.",
+          "The van had always been his biggest cost, and it was the one he knew least about.",
+        ],
+      },
+      {
+        heading: "Miles instead of litres",
+        text: [
+          "When a newer van arrived in April he chose the HMRC flat rate for it: 55p for each of the first 10,000 business miles in 2026/27. It covers fuel, insurance and servicing, so the glovebox is empty. The one catch is that he has to stay with the flat rate for as long as he uses that van.",
+          "Since then he has logged 1,900 miles between the greenhouse and his markets. That is £1,045 to take off his profit before tax.",
+        ],
+      },
+      {
+        heading: "Coins, too",
+        text: ["Market customers still like cash. Leon pays it in at the Post Office on Monday, along with a parcel or two, and it sits next to the card sales in the same list."],
+      },
+    ],
+    week: [
+      { when: "Monday", what: "Pays in the weekend's cash, then waters everything twice." },
+      { when: "Wednesday", what: "Buys compost and trays. The receipt is photographed on the bonnet." },
+      { when: "Saturday", what: "Market day. The mileage is logged before the gazebo is up." },
+    ],
+    feature: { label: "See how expenses work", to: "/expenses" },
+  },
+  {
+    slug: "nadine-costa",
+    name: "Nadine Costa",
+    trade: "Sound engineer",
+    city: "Glasgow",
+    role: "Sound engineer, Glasgow",
+    photo: "nadine",
+    alt: "Nadine Costa in a denim jacket, standing beside the mixing desk in her Glasgow studio",
+    metric: "£1,056 gap found in time",
+    quote: "I moved the studio, the piano and the cat. It never crossed my mind that my tax had moved as well.",
+    title: "How Nadine caught up with Scottish tax",
+    intro: "Nadine records bands by day and podcasts by night. When she moved from Newcastle to Glasgow she kept her clients, her prices and, by mistake, her tax rate.",
+    plan: "Pro",
+    potRate: "23%",
+    tradingSince: "2017",
+    body: [
+      {
+        heading: "Same work, different bands",
+        text: [
+          "Income Tax on what you earn from work has its own bands in Scotland, and what counts is where you live, not where your clients are. Nadine found out from a drummer.",
+          "She put her expected profit of £48,000 into the calculator twice. For 2026/27 the Income Tax came to £7,086 for England and £8,142 for Scotland. The gap is £1,056, and her pot had been filling for the smaller number.",
+        ],
+      },
+      {
+        heading: "Three points on the dial",
+        text: [
+          "She moved the pot from 20% to 23% in May, while most of the year's invoices were still to come. Spread over that many payments she hardly felt it.",
+          "National Insurance did not change, because Class 4 is the same across the UK. That was one less thing to look up.",
+        ],
+      },
+      {
+        heading: "What she would tell anyone moving house",
+        text: ["Put tax on the same list as the broadband and the council tax. It takes a minute to check and a lot longer to find a thousand pounds in January."],
+      },
+    ],
+    week: [
+      { when: "Monday", what: "Invoices last week's sessions, with the purchase order number for the two clients who insist on one." },
+      { when: "Wednesday", what: "Podcast night. Three shows, one repeat invoice each." },
+      { when: "Friday", what: "Looks at who has paid, then turns the phone off and the monitors up." },
+    ],
+    feature: { label: "Compare tax in Scotland", to: "/tax-calculator" },
+  },
 ];
 
-/** The three stories shown on the home page, in the design's order. */
-export const homeStories = stories.slice(0, 3);
 export const storyBySlug = (slug?: string) => stories.find((s) => s.slug === slug);

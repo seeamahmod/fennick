@@ -37,7 +37,7 @@ const topics: PageMeta[] = [
   { path: "/expenses", title: "Expenses app for sole traders", description: "Match receipts from a photo and work out your 2026/27 mileage and working from home claims with a free calculator based on HMRC flat rates." },
   { path: "/pricing", title: "Pricing for sole trader accounts", description: "Compare the Free, Pro and Studio plans line by line, switch between monthly and yearly prices, and find the cheapest plan for your month." },
   { path: "/tax-calculator", title: "Sole trader tax calculator 2026/27", description: "Work out Income Tax and Class 4 National Insurance on your self-employed profit for 2026/27, including Scotland, with every band shown." },
-  { path: "/stories", title: "Freelancer stories from across the UK", description: "How a photographer, an illustrator, a furniture maker and a ceramicist handle invoices, tax and receipts. Fictional stories, familiar problems." },
+  { path: "/stories", title: "Freelancer stories from across the UK", description: "How eight UK freelancers, from a baker to a sound engineer, handle invoices, tax and receipts. Fictional stories, familiar problems." },
   ...stories.map((s) => ({
     path: `/stories/${s.slug}`,
     title: `${s.name}, ${s.trade.toLowerCase()}`,

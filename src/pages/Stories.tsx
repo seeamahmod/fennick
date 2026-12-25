@@ -10,8 +10,8 @@ import { AppCta } from "../sections/AppCta";
 export const StoriesPage = () => (
   <>
     <PageTop className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
-      <Words as="h1" text="Freelancer stories from Leeds to London" className="t-h1 max-w-[800px]" />
-      <p className="t-lead text-muted lg:w-[380px] lg:shrink-0">Four people, four trades and one thing in common: money admin was the part of the job they liked least.</p>
+      <Words as="h1" text="Freelancer stories from Glasgow to Brighton" className="t-h1 max-w-[800px]" />
+      <p className="t-lead text-muted lg:w-[380px] lg:shrink-0">Eight people, eight trades and one thing in common: money admin was the part of the job they liked least.</p>
     </PageTop>
     <section className="pb-16 lg:pb-30">
       <ul className="wrap flex flex-col gap-4 md:gap-6">
