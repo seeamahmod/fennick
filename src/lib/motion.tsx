@@ -45,7 +45,7 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
 /*  data-reveal              fade and rise on enter (CSS)                     */
 /*  data-stagger             children drop in one after another (CSS)         */
 /*  data-line                divider draws left to right (CSS)                */
-/*  data-parallax-img="0.9"  photo drifts inside its frame                    */
+/*  data-parallax-img="0.9"  photo zooms out slowly in its frame              */
 /*  data-parallax="1.1"      the element itself drifts                        */
 
 const ENTER = "[data-words='scroll'],[data-reveal],[data-stagger],[data-line]";
@@ -71,16 +71,11 @@ function parallaxImages(root: HTMLElement) {
   root.querySelectorAll<HTMLElement>("[data-parallax-img]").forEach((frame) => {
     const img = frame.querySelector("img");
     if (!img) return;
-    const travel = (1 - factor(frame.dataset.parallaxImg, 0.92)) * 60;
+    // Zooms out from the top edge instead of sliding, so a head near the top is never pushed out of the frame.
     gsap.fromTo(
       img,
-      { yPercent: -travel, scale: 1 + (travel * 2) / 100 },
-      {
-        yPercent: travel,
-        scale: 1 + (travel * 2) / 100,
-        ease: "none",
-        scrollTrigger: { trigger: frame, start: "top bottom", end: "bottom top", scrub: true },
-      },
+      { scale: 1 + (1 - factor(frame.dataset.parallaxImg, 0.92)) * 1.4, transformOrigin: "50% 0%" },
+      { scale: 1, ease: "none", scrollTrigger: { trigger: frame, start: "top bottom", end: "bottom 40%", scrub: true } },
     );
   });
 }
