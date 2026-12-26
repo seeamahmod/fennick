@@ -51,7 +51,7 @@ function PhotoAccordion() {
             onFocus={() => setActive(i)}
             className="relative overflow-hidden rounded-3xl text-left"
           >
-            <Photo name={p.photo} alt={p.alt} priority={i === 0} sizes="(min-width: 768px) 672px, 100vw" className={p.photo === "isla" ? "object-[50%_19%]" : open ? "object-[50%_10%]" : "object-[50%_10%] max-md:object-[50%_15%]"} />
+            <Photo name={p.photo} alt={p.alt} priority={i === 0} sizes="(min-width: 768px) 672px, 100vw" className={p.photo === "isla" ? "object-[50%_19%]" : "object-[50%_10%]"} />
             <span className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-b from-ink/0 to-ink/56" />
             <span
               className={`absolute right-4 bottom-12 flex items-center gap-3.5 rounded-[18px] bg-white p-4 whitespace-nowrap shadow-float transition-[opacity,transform] lg:top-6 lg:right-6 lg:bottom-auto ${open ? "delay-300 duration-700 ease-settle" : "pointer-events-none -translate-y-4 opacity-0 duration-200"}`}
@@ -68,10 +68,10 @@ function PhotoAccordion() {
                 <span className="font-semibold">{p.note.body}</span>
               </span>
             </span>
-            <span className="t-small absolute inset-x-5 bottom-4 flex gap-2 font-medium text-white md:inset-x-6 md:bottom-6">
+            <span className="t-small absolute inset-x-3 bottom-3 flex sm:inset-x-5 sm:bottom-4 gap-2 font-medium text-white md:inset-x-6 md:bottom-6">
               <span className="mt-1.5 size-2 shrink-0 rounded-full bg-orange" />
-              <span className="md:max-desk:hidden">{p.label}</span>
-              <span className="hidden md:max-desk:block" aria-hidden="true">
+              <span className={`md:max-desk:hidden ${open ? "" : "max-md:sr-only"}`}>{p.label}</span>
+              <span className={`hidden md:max-desk:block ${open ? "" : "max-md:block"}`} aria-hidden="true">
                 {p.label.split(" ")[0]}
               </span>
             </span>

@@ -130,6 +130,11 @@ html.fx [data-line]:not(.in) { scale: 0 1; }
 .accordion { display: flex; flex-direction: column; gap: 10px; height: 560px; contain: layout paint; }
 .accordion > * { flex: 1 1 0; min-height: 0; min-width: 0; transition: flex-grow 0.8s var(--ease-out-soft); }
 .accordion > [aria-expanded="true"] { flex-grow: 4.6; }
+/* Phones: the open photo on top, the other three side by side below, so no face is cut. */
+@media (width < 768px) {
+  .accordion { display: grid; grid-template: minmax(0, 1fr) 160px / repeat(3, minmax(0, 1fr)); }
+  .accordion > [aria-expanded="true"] { grid-column: 1 / -1; order: -1; }
+}
 @media (width >= 768px) {
   .accordion { flex-direction: row; gap: 16px; height: 440px; }
   .accordion > [aria-expanded="true"] { flex-grow: 3.36; }
